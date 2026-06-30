@@ -1,0 +1,2 @@
+# CommandPhiEditor
+一个使用命令行的Phigros自制谱编辑器
